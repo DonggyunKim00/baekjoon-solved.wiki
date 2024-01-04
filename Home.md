@@ -6,3 +6,5 @@
 
 ### [Queue](https://github.com/DonggyunKim00/baekjoon-solved/wiki/Queue)
 
+참고: https://helloworldjavascript.net/pages/282-data-structures.html
+
