@@ -6,3 +6,6 @@
 ### [Queue](https://github.com/DonggyunKim00/baekjoon-solved/wiki/Queue)
 > 참고: https://helloworldjavascript.net/pages/282-data-structures.html
 
+## JavaScript 문법 
+### [얕은복사와 깊은복사](https://github.com/DonggyunKim00/baekjoon-solved/wiki/%EC%96%95%EC%9D%80%EB%B3%B5%EC%82%AC%EC%99%80-%EA%B9%8A%EC%9D%80%EB%B3%B5%EC%82%AC)
+
