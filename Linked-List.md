@@ -18,10 +18,83 @@ TAIL = 마지막 노드
 > 리스트의 구조에 따라 단일 연결리스트, 이중 연결리스트 두가지로 나뉜다.
 >> 단일 연결리스트 : 노드의 구조 = data + link(next) , 다음 노드의 주소만 가진다. <br>
 이중 연결리스트 : 노드의 구조 = link(prev) + data + link(next), 이전,다음 노드의 주소를 전부 가진다.
+<img width="680" alt="스크린샷 2024-01-07 오후 5 54 00" src="https://github.com/DonggyunKim00/baekjoon-solved/assets/110156792/6f1771bc-99e0-4083-88d2-c74a68012ea8">
+
+
+> 구현 예시
+```
+
+```
 
 ## 🚀 문제풀이
 
 ### [백준 2164 카드2](https://www.acmicpc.net/problem/2164)
 ```
+const fs = require("fs");
 
+const filePath = process.platform === "linux" ? "/dev/stdin" : "input.txt";
+const input = Number(fs.readFileSync(filePath, "utf8").toString().trim());
+
+class Node {
+  constructor(data) {
+    this.prev = null;
+    this.data = data;
+    this.next = null;
+  }
+}
+
+class LinkedList {
+  constructor() {
+    this.head = null;
+    this.tail = null;
+    this.length = 0;
+  }
+
+  addNodeLast(data) {
+    const newNode = new Node(data);
+    if (!this.head) {
+      this.head = newNode;
+      this.tail = newNode;
+    } else {
+      this.tail.next = newNode;
+      newNode.prev = this.tail;
+      this.tail = newNode;
+    }
+    this.length++;
+  }
+
+  deleteHead() {
+    if (this.head === null) {
+      return;
+    }
+    if (this.head.next !== null) {
+      this.head.next.prev = null;
+    }
+    this.head = this.head.next;
+    this.length--;
+  }
+  getHead() {
+    return this.head.data;
+  }
+  getSize() {
+    return this.length;
+  }
+}
+
+const logic = () => {
+  const linkedList = new LinkedList();
+
+  for (let i = 1; i <= input; i++) {
+    linkedList.addNodeLast(i);
+  }
+  while (linkedList.getSize() > 1) {
+    linkedList.deleteHead();
+    const head = linkedList.getHead();
+    linkedList.deleteHead();
+
+    linkedList.addNodeLast(head);
+  }
+
+  console.log(linkedList.getHead());
+};
 ```
