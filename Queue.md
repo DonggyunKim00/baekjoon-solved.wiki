@@ -33,3 +33,7 @@ while (queue.length > 0) {
 
 // 출처: https://zeus2141.tistory.com/128 [코딩공학:티스토리]
 ```
+
+<br>
+
+> 참고: https://helloworldjavascript.net/pages/282-data-structures.html
