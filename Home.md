@@ -4,8 +4,13 @@
 ## 자료구조 
 ### [Stack](https://github.com/DonggyunKim00/baekjoon-solved/wiki/Stack)
 ### [Queue](https://github.com/DonggyunKim00/baekjoon-solved/wiki/Queue)
-> 참고: https://helloworldjavascript.net/pages/282-data-structures.html
+### [Linked-List](https://github.com/DonggyunKim00/baekjoon-solved/wiki/%EC%A0%95%EB%A0%AC-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
+> 참고1: https://helloworldjavascript.net/pages/282-data-structures.html <br>
+> 참고2: https://carrotweb.tistory.com/197
 
 ## JavaScript 문법 
 ### [얕은복사와 깊은복사](https://github.com/DonggyunKim00/baekjoon-solved/wiki/%EC%96%95%EC%9D%80%EB%B3%B5%EC%82%AC%EC%99%80-%EA%B9%8A%EC%9D%80%EB%B3%B5%EC%82%AC)
+
+## 정렬
+### [정렬 알고리즘](https://github.com/DonggyunKim00/baekjoon-solved/wiki/%EC%A0%95%EB%A0%AC-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
 
