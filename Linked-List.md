@@ -100,3 +100,8 @@ const logic = () => {
   console.log(linkedList.getHead());
 };
 ```
+
+<br>
+
+> 참고1: https://carrotweb.tistory.com/197 <br>
+> 참고2: https://valueengine.tistory.com/6
