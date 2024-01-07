@@ -1,1 +1,27 @@
-123
+## 📖 연결 리스트(Linked List) 의 개념
+1. index를 사용하는 배열과 달리 **연결(link)을 이용**해 구현한 리스트 
+2. 값들이 서로 연결되어 있다. (노드들의 연결을 의미)
+
+3. Node = Date Field + Link Field
+> Data Field = 노드의 실제 값이 저장된 곳 <br>
+Link Field = 다음 노드의 주소가 저장된 곳 <br>
+HEAD = 첫번째 노드 <br> 
+TAIL = 마지막 노드
+
+<img width="505" alt="스크린샷 2024-01-07 오후 4 43 36" src="https://github.com/DonggyunKim00/baekjoon-solved/assets/110156792/5c25dad0-42ea-4c4a-ae18-01c98c64694a">
+
+출처 : https://valueengine.tistory.com/6
+
+## 🛠️ Tip
+> 노드의 삭제, 추가가 용이하기 때문에 리스트의 구조적인 변화가 많다면, 연결리스트 사용을 지향한다.
+
+> 리스트의 구조에 따라 단일 연결리스트, 이중 연결리스트 두가지로 나뉜다.
+>> 단일 연결리스트 : 노드의 구조 = data + link(next) , 다음 노드의 주소만 가진다. <br>
+이중 연결리스트 : 노드의 구조 = link(prev) + data + link(next), 이전,다음 노드의 주소를 전부 가진다.
+
+## 🚀 문제풀이
+
+### [백준 2164 카드2](https://www.acmicpc.net/problem/2164)
+```
+
+```
